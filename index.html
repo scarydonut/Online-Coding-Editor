@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Coding Editor
+        </title>
+        <link rel="stylesheet" href="style.css">
+        <link  href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.25.0/themes/prism-tomorrow.min.css" rel="stylesheet">
+    </head>
+    <body>
+        <div class="editor-container">
+            <div class="toolbar">
+                <button onclick="runCode()">Run</button>
+                <button onclick="clearCode()">Clear</button>
+            </div>
+            <div class="code-editor">
+                <textarea id="code" placeholder="Write your code here..."></textarea>
+                <pre><code id="highlighted-code" class="language-javascript"></code></pre>
+            </div>
+            <div class="output">
+                <h4>Output</h4>
+                <iframe id="output-frame"></iframe>
+            </div>
+        </div>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.25.0/prism.min.js"></script>
+        <script src ="script.js"></script>
+    </body>
+</html>
